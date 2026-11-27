@@ -115,7 +115,10 @@ function toggleMenu(nav, navSections, forceExpanded = null) {
 export default async function decorate(block) {
   // load nav as fragment
   const navMeta = getMetadata('nav');
-  const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
+  const authorBase = window.hlx.codeBasePath.endsWith('.resource')
+    ? window.hlx.codeBasePath.slice(0, -'.resource'.length) : '';
+  const defaultNav = document.body.classList.contains('pldt') ? `${authorBase}/power-week-nav` : '/nav';
+  const navPath = navMeta ? new URL(navMeta, window.location).pathname : defaultNav;
   const fragment = await loadFragment(navPath);
 
   // decorate nav DOM

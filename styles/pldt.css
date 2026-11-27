@@ -1,0 +1,207 @@
+@font-face {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('../fonts/montserrat-latin.woff2') format('woff2');
+}
+
+body.pldt {
+  --pldt-red: #d61d23;
+  --pldt-crimson: #c51f4b;
+  --background-color: white;
+  --text-color: #333;
+  --link-color: #d61d23;
+  --link-hover-color: #b3121f;
+  --body-font-family: montserrat, arial, sans-serif;
+  --heading-font-family: montserrat, arial, sans-serif;
+  --body-font-size-m: 14px;
+  --nav-height: 76px;
+
+  line-height: 1.45;
+}
+
+.pldt h1,
+.pldt h2,
+.pldt h3 {
+  letter-spacing: normal;
+  font-weight: 800;
+}
+
+.pldt main > .section {
+  margin: 0;
+  padding: 44px 0;
+}
+
+.pldt main > .section > div {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.pldt main h2 {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 3.5vw, 40px);
+  font-weight: 900;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.pldt main a.button:any-link {
+  min-height: 44px;
+  margin: 0;
+  padding: 11px 26px;
+  border: 0;
+  border-radius: 100px;
+  background: var(--pldt-red);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.pldt main a.button:hover {
+  background: #b3121f;
+}
+
+.pldt :focus-visible {
+  outline: 3px solid #333;
+  outline-offset: 4px;
+}
+
+.pldt main > .campaign-notice {
+  padding: 9px 0;
+  background: #222;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+.pldt .campaign-notice p,
+.pldt .subscriber p {
+  margin: 0;
+}
+
+.pldt main > .campaign {
+  padding: 0;
+  background: linear-gradient(100deg, #f1e0b8 0%, #f6e9c9 55%, #ffd9cf 100%);
+}
+
+.pldt main > .subscriber {
+  padding: 18px 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+.pldt .subscriber a {
+  font-weight: 700;
+}
+
+.pldt main > .plans {
+  background: #fff8da;
+  text-align: center;
+}
+
+.pldt .plans :where(.default-content-wrapper > p:first-of-type) {
+  margin: 0 0 26px;
+  font-size: 18px;
+}
+
+.pldt .plans .plan-options-wrapper + .default-content-wrapper {
+  margin-top: 30px;
+}
+
+.pldt .plans a.button:any-link {
+  background: var(--pldt-crimson);
+}
+
+.pldt main > .steps {
+  background: #2e2f33;
+  color: white;
+}
+
+.pldt main > .faqs {
+  background: #f2f2f2;
+}
+
+.pldt .mechanics :where(.default-content-wrapper:last-child > p) {
+  margin: 20px 0 0;
+  color: #666;
+  font-size: 12px;
+  text-align: center;
+}
+
+.pldt main > .closing {
+  background: #e84684;
+  color: white;
+  text-align: center;
+}
+
+.pldt .closing p {
+  font-size: 17px;
+}
+
+.pldt .closing a.button:any-link {
+  background: white;
+  color: #b3121f;
+}
+
+.pldt .header .nav-wrapper {
+  background: white;
+  box-shadow: 0 4px 9px -1px #ebebeb;
+}
+
+.pldt .header nav {
+  max-width: 1100px;
+  height: 76px;
+  font-size: 13px;
+}
+
+.pldt .header nav .nav-brand img {
+  width: 132px;
+  height: auto;
+}
+
+.pldt .header nav .nav-sections {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.pldt .header :where(nav .nav-sections) a {
+  color: #222;
+}
+
+.pldt .header :where(.nav-tools) a {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 100px;
+  background: var(--pldt-red);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.pldt footer {
+  background: #1f1f22;
+  color: #ccc;
+  font-size: 12px;
+}
+
+.pldt footer .footer > div {
+  max-width: 1100px;
+  padding: 26px 20px;
+}
+
+.pldt footer.footer-wrapper a {
+  color: white;
+}
+
+.pldt footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 0;
+  list-style: none;
+}

@@ -118,6 +118,12 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
+  if (document.body.classList.contains('pldt')) {
+    const plans = main.querySelector('.section.plans');
+    const steps = main.querySelector('.section.steps');
+    if (plans) plans.id = 'plans';
+    if (steps) steps.id = 'how';
+  }
   decorateBlocks(main);
   decorateButtons(main);
 }
@@ -129,6 +135,10 @@ export function decorateMain(main) {
 async function loadEager(doc) {
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
+  if (doc.querySelector('main .campaign-hero')) doc.body.classList.add('pldt');
+  if (doc.body.classList.contains('pldt')) {
+    await loadCSS(`${window.hlx.codeBasePath}/styles/pldt.css`);
+  }
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);

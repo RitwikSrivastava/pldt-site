@@ -1,0 +1,40 @@
+{
+  "definitions": [
+    {
+      "title": "Plan Options",
+      "id": "plan-options",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": { "name": "Plan Options", "filter": "plan-options" }
+          }
+        }
+      }
+    },
+    {
+      "title": "Load Offer",
+      "id": "load-offer",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block/item",
+            "template": { "name": "Load Offer", "model": "load-offer" }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "load-offer",
+      "fields": [
+        { "component": "number", "valueType": "number", "name": "speed", "label": "Speed (Mbps)" },
+        { "component": "number", "valueType": "number", "name": "days", "label": "Validity (days)" },
+        { "component": "number", "valueType": "number", "name": "price", "label": "Price (PHP)" },
+        { "component": "text", "valueType": "string", "name": "badge", "label": "Featured badge (optional)" }
+      ]
+    }
+  ],
+  "filters": [{ "id": "plan-options", "components": ["load-offer"] }]
+}

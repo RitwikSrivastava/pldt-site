@@ -136,8 +136,145 @@
           {
             "name": "Highlight",
             "value": "highlight"
+          },
+          {
+            "name": "Campaign Hero",
+            "value": "campaign"
+          },
+          {
+            "name": "Campaign Notice",
+            "value": "campaign-notice"
+          },
+          {
+            "name": "Subscriber Strip",
+            "value": "subscriber"
+          },
+          {
+            "name": "Benefits",
+            "value": "benefits"
+          },
+          {
+            "name": "Plans",
+            "value": "plans"
+          },
+          {
+            "name": "How to Avail",
+            "value": "steps"
+          },
+          {
+            "name": "FAQs",
+            "value": "faqs"
+          },
+          {
+            "name": "Promo Mechanics",
+            "value": "mechanics"
+          },
+          {
+            "name": "Closing CTA",
+            "value": "closing"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "accordion-item",
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "question",
+        "label": "Question"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "answer",
+        "label": "Answer"
+      }
+    ]
+  },
+  {
+    "id": "campaign-card",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Icon (optional)"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Icon alternative text",
+        "value": ""
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "text",
+        "label": "Content"
+      }
+    ]
+  },
+  {
+    "id": "campaign-hero",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "logo",
+        "label": "Product logo"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "logoAlt",
+        "label": "Product logo alternative text",
+        "value": "PLDT Home Fiber Prepaid"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "copy_headline",
+        "label": "Headline (Heading 1)"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "copy_tagline",
+        "label": "Tagline"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "copy_action",
+        "label": "Call to action (bold link)"
+      },
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Campaign image"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Campaign image alternative text"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "badges_speed",
+        "label": "Speed badge"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "badges_validity",
+        "label": "Validity badge"
       }
     ]
   },
@@ -212,6 +349,35 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "load-offer",
+    "fields": [
+      {
+        "component": "number",
+        "valueType": "number",
+        "name": "speed",
+        "label": "Speed (Mbps)"
+      },
+      {
+        "component": "number",
+        "valueType": "number",
+        "name": "days",
+        "label": "Validity (days)"
+      },
+      {
+        "component": "number",
+        "valueType": "number",
+        "name": "price",
+        "label": "Price (PHP)"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "badge",
+        "label": "Featured badge (optional)"
       }
     ]
   }

@@ -1,0 +1,54 @@
+.accordion details {
+  padding: 16px 0;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.accordion summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: #666;
+  font-size: 18px;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary::after {
+  content: "";
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin: 5px 5px 0 0;
+  transform: rotate(45deg);
+  border-right: 3px solid currentcolor;
+  border-bottom: 3px solid currentcolor;
+}
+
+.accordion details[open] summary {
+  color: #c21919;
+}
+
+.accordion details[open] summary::after {
+  margin-top: 12px;
+  transform: rotate(-135deg);
+}
+
+.accordion summary p {
+  margin: 0;
+}
+
+.accordion .accordion-answer {
+  color: #222;
+  font-size: 17px;
+}
+
+@media (width >= 900px) {
+  .accordion summary {
+    font-size: 22px;
+  }
+}

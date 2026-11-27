@@ -33,6 +33,42 @@
             {
               "name": "Highlight",
               "value": "highlight"
+            },
+            {
+              "name": "Campaign Hero",
+              "value": "campaign"
+            },
+            {
+              "name": "Campaign Notice",
+              "value": "campaign-notice"
+            },
+            {
+              "name": "Subscriber Strip",
+              "value": "subscriber"
+            },
+            {
+              "name": "Benefits",
+              "value": "benefits"
+            },
+            {
+              "name": "Plans",
+              "value": "plans"
+            },
+            {
+              "name": "How to Avail",
+              "value": "steps"
+            },
+            {
+              "name": "FAQs",
+              "value": "faqs"
+            },
+            {
+              "name": "Promo Mechanics",
+              "value": "mechanics"
+            },
+            {
+              "name": "Closing CTA",
+              "value": "closing"
             }
           ]
         }
@@ -50,7 +86,11 @@
         "hero",
         "cards",
         "columns",
-        "fragment"
+        "fragment",
+        "campaign-hero",
+        "campaign-cards",
+        "plan-options",
+        "accordion"
       ]
     }
   ]
